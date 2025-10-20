@@ -40,38 +40,93 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#`1
 
 Describe the purpose of your survey:
-```
-write your answer here...
-```
+
+The purpose of the survey is to gather insights about voters' top issues, expectations, and preferences as the election approaches. With this information, the party can customize its campaign strategy and platform accordingly.
 
 Describe your target population, sampling frame, sampling units, and observational units:
-```
-write your answer here...
-```
+
+Target population: Eligible voters (Canadian citizens, 18 and older)
+Sampling frame: Election Canada's list of eligible voters
+Sampling units: An individual eligible voter within the sampling frame
+Observational units: An individual eligible voter within the target population
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
-7. write your question here... (optional)
-8. write your question here... (optional)
-9. write your question here... (optional)
-10. write your question here... (optional)
-```
+1. How likely are you to vote for the Awesome Party in the upcoming election? (sliding scale - multiple choice single-select)
+    a. Very likely
+    b. Somehwat likely
+    c. Undecided
+    d. Somewhat unlikely
+    e. Very unlikely
+    f. Prefer not to answer
+
+2. What are the 3 most important issues facing Canada today? Please select 3 issues. (multiple choice multi-select)
+    a. The rising cost of living
+    b. The economy
+    c. U.S. tensions
+    d. Healthcare
+    e. Housing affordability
+    f. Immigration
+    g. Crime & public safety
+    h. Climate change
+    i. Job security & unemployment
+    j. Indigenous reconciliation
+    k. Other _______ (please specify)
+    k. Prefer not to answer
+
+3. What are the 3 most important factors that help you decide how to vote? Please select 3 issues. (multiple choice multi-select)
+    a. Party platform
+    b. Local MP
+    c. Debates
+    d. Strategic voting
+    e. Discussions with friends & family
+    f. Media coverage
+    g. Past performance of the leader or party
+    h. Other ________ (please specify)
+    i. Prefer not to answer
+
+4. What are the 3 most important qualities in a political leader? Please select 3 issues. (multiple choice multi-select)
+    a. Integrity
+    b. Political experience
+    c. Strong leadership
+    d. Economic competence
+    e. Communication skills
+    f. Empathy
+    g. Leadership
+    h. Other ______ (please specify)
+    i. Prefer not to answer
+
+5. How well do you think Awesome Party's leader understands the issues facing Canada? (sliding scale - multiple choice single-select)
+    a. Very well
+    b. Somewhat well
+    c. Neutral
+    d. Somewhat poorly
+    e. Very poorly
+    f. Prefer not to answer
 
 ## Part B - Survey Evaluation:
 
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: rejective sampling, multi-stage stratified sampling (stratified by province and population groups)
+2. Sample size: 16,760 (41.9% response rate and 40,000 questionnaires sent out)
+3. Target population: all persons 15 years of age and older in Canada, excluding residents of the Yukon, Northwest Territories, and Nunavut, full-time residents of institutions, and residents of First Nations reserves
+4. Sampling frame: residents of Canada 15 and over, who have a landline or cellular number registered with Statistics Canada dwelling frame
+5. Survey mode(s): electronic questionnaire or through CATI (computer assisted telephone interviewing)
+6. Timeline: 2018-09-04 to 2018-12-28 for data collection
+7. Response rate: 41.9%
+8. Weights: 
+    a. WGHT_PER: This is the basic weighting factor for analysis at the person level, i.e. to calculate estimates of the number of persons (non-institutionalized and aged 15 or over) having one or several given characteristics.
+    b. Person weight for respondents who were non-volunteers & not 'rejected' was mulitiplied by a factor to adjust for rejective sampling.
+9. Data processing: Processing used the SSPE set of generalized processing steps and utilities to allow subject matter and survey support staff to specify and run the processing of the survey in a timely fashion with high quality outputs.
+10. Cleaning, imputation, etc: Except in a few cases, all imputations were made using donor records selected through a score function. 
+11. Sources of error: imperfect coverage & non-response
+12. Limitations, known biases, etc: non-response bias
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
 ```
 
 ## Rubric
